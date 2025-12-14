@@ -14,7 +14,7 @@
         order by id desc
     </select>
 
-    <select id="selectByUsername">
+    <select id="selectByUsername" resultType="com.example.entity.User">
         select * from 'user' where username = #{username}
     </select>
 
